@@ -1,0 +1,1 @@
+![](https://github.com/stefanmalcek/LostAndFoundManager/blob/dev/images/ClassDiagram.jpg)
