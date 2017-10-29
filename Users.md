@@ -1,7 +1,7 @@
 Lost & Found application is used by two types of accounts. 
 
 **Users**  
-These people are the standard users of this application. They can report missing items, see the list of missing items and return items to their owners. 
+These people are the standard users of this application. They can report missing items, report found items, see the list of items and return items to their owners. 
   
 
 **Administrators**  
