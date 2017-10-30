@@ -1,1 +1,1 @@
-![](https://github.com/stefanmalcek/LostAndFoundManager/blob/dev/images/ClassDiagram.jpg)
+![](https://github.com/stefanmalcek/LostAndFoundManager/blob/master/images/ClassDiagram.jpg)
